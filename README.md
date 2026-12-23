@@ -1,149 +1,166 @@
-🛍️ Bayt Gadgets
+# 🛍️ Bayt Gadgets
+### E-Commerce Analytics, Returns Prediction & Business Intelligence Platform
 
-E-Commerce Orders, Returns & Business Intelligence Platform
+<p align="center">
+  **Turning E-Commerce Data into Smarter Business Decisions.**
+</p>
 
-Turning E-Commerce Data into Smarter Business Decisions.
-
-Bayt Gadgets is an integrated E-Commerce Data Analytics and Business Intelligence project designed to transform raw business data into meaningful insights, interactive dashboards, and predictive machine learning solutions.
-
-The platform combines Data Analytics, Business Intelligence, Data Visualization, and Machine Learning in one interactive experience.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
 
 ---
 
-🚀 Project Overview
+## 📌 Project Overview
 
-The project focuses on analyzing e-commerce orders, customer behavior, delivery performance, payment methods, and product returns across the Saudi Arabian market.
+**Bayt Gadgets** is an integrated E-Commerce Data Analytics and Business Intelligence platform designed to transform raw business data into actionable insights, interactive visualizations, and predictive machine learning solutions.
 
-It provides multiple analytical tools and dashboards to help understand business performance, identify operational risks, and support data-driven decision-making.
+The project brings together Data Analytics, Business Intelligence, Data Visualization, and Predictive Modeling within one interactive web experience.
 
-✨ Key Features
+Focusing on the Saudi Arabian e-commerce market, the platform explores customer behavior, order performance, delivery operations, payment methods, and product returns to support smarter, data-driven business decisions.
 
-1. Interactive Web Platform
+---
 
-- Modern, responsive user interface.
-- Interactive navigation between analytical tools.
+## 📊 Business Snapshot
+
+| Business Metric | Value |
+|:---|---:|
+| Total Orders | 11,728 |
+| Delivered Orders | 11,037 |
+| Total Customers | 5,454 |
+| Cities Covered | 14 |
+| ML Features | 23 |
+| Return Rate (Delivered Orders) | 10.59% |
+
+---
+
+## ✨ Platform Features
+
+### 1. 🌐 Interactive Web Platform
+
+A centralized web experience that connects all analytical components.
+
+- Modern and responsive interface.
+- Interactive navigation between analytical sections.
 - Animated introduction and dashboard experience.
-- Interactive data visualization.
+- Interactive charts and data visualizations.
 - Downloadable analytical resources.
-- Integrated project storytelling experience.
+- Integrated project storytelling.
 
-2. Power BI Dashboard
+### 2. 📈 Power BI – Business Intelligence
 
-An interactive business intelligence dashboard covering:
+An interactive dashboard designed to explore business performance across four analytical dimensions.
 
-- Executive Overview.
-- Logistics & Cities Performance.
-- Returns & Cash on Delivery (COD) Risk.
-- Customer Loyalty Analysis.
+| Dashboard | Analytical Focus |
+|:---|:---|
+| Executive Overview | Overall business performance and KPIs |
+| Logistics & Cities | Delivery performance and geographic insights |
+| Returns & COD Risk | Return behavior and payment-related risks |
+| Customer Loyalty | Customer purchasing behavior and loyalty |
 
-3. Excel Analytics
+### 3. 📗 Excel Analytics
 
+- Structured business analysis.
 - Interactive Excel workbook.
-- Business performance analysis.
-- Structured analytical reporting.
+- Performance reporting.
+- Business metrics exploration.
 
-4. Tableau Visualization
+### 4. 📊 Tableau Visualization
 
-- Interactive data visualization.
-- Business trends and performance exploration.
+- Interactive business visualizations.
+- Trend exploration.
+- Performance analysis.
+- Visual exploration of business patterns.
 
-5. Machine Learning – Return Prediction
+### 5. 🤖 Machine Learning – Return Prediction
 
-A predictive machine learning component designed to identify potentially returned orders.
+A supervised classification component developed to identify potentially returned orders.
 
-Models Evaluated:
+**Models Evaluated**
 
-- Logistic Regression.
-- Decision Tree.
-- Random Forest.
-- XGBoost.
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- XGBoost
 
-Evaluation Metrics:
+**Evaluation Framework**
 
-- Accuracy.
-- Precision.
-- Recall.
-- F1-Score.
-- ROC-AUC.
-- Confusion Matrix.
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Confusion Matrix
 
-The project also includes threshold exploration to understand the trade-off between precision and recall.
+The project also explores different classification thresholds to understand the trade-off between Precision and Recall.
 
-6. Streamlit ML Application
+### 6. 🚀 Streamlit – ML Application
 
-A dedicated Streamlit application featuring:
+A dedicated interactive application for exploring and evaluating machine learning models.
+
+**Key Capabilities**
 
 - Model comparison.
-- Performance evaluation.
+- Classification performance evaluation.
 - Confusion matrix visualization.
 - Threshold exploration.
 - Final test-set evaluation.
-- CSV upload for new order predictions (when the trained model file is provided).
+- CSV upload for new order predictions.
 - Downloadable prediction results.
 
----
-
-📊 Dataset Overview
-
-The project covers e-commerce business data with the following scope:
-
-Metric| Value
-Total Orders| 11,728
-Delivered Orders| 11,037
-Customers| 5,454
-Cities| 14
-Machine Learning Features| 23
-Return Rate (Delivered Orders)| 10.59%
-
-Business dimensions include:
-
-- Orders and returns.
-- Customers and demographics.
-- Products and categories.
-- Payment methods.
-- Marketing channels.
-- Delivery performance.
-- Return reasons.
-- Geographic analysis.
+*Note: New-order predictions require the trained model artifact (`model.joblib`).*
 
 ---
 
-🧠 Machine Learning Results
+## 🧠 Machine Learning Performance
 
-Four classification algorithms were evaluated to identify potential returned orders.
+The final model evaluation at a classification threshold of **0.45** produced the following test-set results:
 
-The final test evaluation at a 0.45 threshold achieved:
+| Evaluation Metric | Result |
+|:---|---:|
+| ROC-AUC | 62.93% |
+| Recall | 65.13% |
+| Precision | 13.64% |
+| Accuracy | 55.08% |
 
-Metric| Result
-ROC-AUC| 62.93%
-Recall| 65.13%
-Precision| 13.64%
-Accuracy| 55.08%
+### Model Interpretation
 
-Important: The model has limited predictive power. Its output should be treated as a risk-ranking signal rather than a definitive decision about an individual order.
+The results indicate limited predictive performance.
 
----
+The model demonstrates some ability to identify returned orders, but its low Precision means that many orders classified as high-risk may not actually be returned.
 
-🛠️ Technologies & Tools
-
-Category| Technologies
-Programming| Python, JavaScript
-Data Analysis| Pandas, NumPy
-Machine Learning| Scikit-learn, XGBoost
-Visualization| Power BI, Tableau, Excel
-Web Development| HTML5, CSS3, JavaScript
-ML Deployment| Streamlit
-Data Visualization| Altair
-Development| Jupyter Notebook, VS Code
-Version Control| Git & GitHub
+Therefore, predictions should be interpreted as **risk-ranking signals**, not definitive decisions about individual orders.
 
 ---
 
-📂 Project Structure
+## 🛠️ Technology Stack
 
+| Category | Technologies |
+|:---|:---|
+| Programming | Python, JavaScript |
+| Data Analysis | Pandas, NumPy |
+| Machine Learning | Scikit-learn, XGBoost |
+| Business Intelligence | Power BI |
+| Data Visualization | Tableau, Excel, Altair |
+| Web Development | HTML5, CSS3, JavaScript |
+| ML Deployment | Streamlit |
+| Development Tools | Jupyter Notebook, VS Code |
+| Version Control | Git, GitHub |
+
+---
+
+## 📂 Project Architecture
+
+```text
 Bayt_Gadgets_Web/
 │
 ├── index.html
+│
 ├── style.css
 ├── extra.css
 ├── viz.css
@@ -158,11 +175,11 @@ Bayt_Gadgets_Web/
 ├── viz.js
 │
 ├── assets/
-│   ├── Images & Media
-│   ├── Power BI Dashboard (.pbix)
-│   ├── Excel Workbook (.xlsx)
-│   ├── Tableau Workbook (.twb)
-│   └── Machine Learning Notebook (.ipynb)
+│   ├── images/
+│   ├── Power BI Dashboard.pbix
+│   ├── Excel Workbook.xlsx
+│   ├── Tableau Workbook.twb
+│   └── Machine Learning Notebook.ipynb
 │
 ├── streamlit/
 │   ├── app.py
@@ -172,81 +189,116 @@ Bayt_Gadgets_Web/
 │
 ├── start.bat
 └── run_streamlit.bat
+```
 
 ---
 
-💻 Installation & Usage
+## ⚙️ Installation & Setup
 
-1. Clone the Repository
+### Prerequisites
 
-git clone https://github.com/YOUR-USERNAME/Bayt_Gadgets_Web.git
+- Python 3.10+
+- Git
+- A modern web browser
+- Required Python dependencies
 
-2. Navigate to the Project Directory
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/USERNAME/Bayt-Gadgets.git
+```
+
+### 2. Navigate to the Project
+
+```bash
 cd Bayt_Gadgets_Web
+```
 
-3. Run the Web Application
+### 3. Run the Web Platform
 
-Make sure Python is installed, then run:
+Open `index.html` in your browser.
 
-python -m http.server 8000
+Alternatively, run:
 
-Open your browser:
+```bash
+start.bat
+```
 
-http://localhost:8000
-
-Alternatively, run "start.bat" on Windows.
-
-4. Run the Streamlit Application
+### 4. Run the Streamlit Application
 
 Navigate to the Streamlit directory:
 
+```bash
 cd streamlit
+```
 
-Install dependencies:
+Install the dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
-Run the application:
+Launch the application:
 
+```bash
 streamlit run app.py
+```
 
-Note: To enable predictions on new orders, place the trained "model.joblib" file inside the "streamlit/" directory.
+### 5. Enable New Order Predictions
+
+Place the trained model file inside the `streamlit/` directory:
+
+```text
+streamlit/
+└── model.joblib
+```
 
 ---
 
-🎯 Business Objectives
+## 🎯 Business Objectives
 
-The project aims to:
+Bayt Gadgets aims to:
 
-- Understand overall e-commerce performance.
+- Monitor overall e-commerce business performance.
+- Understand customer purchasing behavior.
 - Identify factors associated with product returns.
-- Analyze customer purchasing behavior.
-- Evaluate payment methods and COD-related risks.
-- Monitor delivery performance across cities.
-- Compare machine learning classification models.
-- Support business decisions through predictive analytics.
+- Analyze payment methods and Cash on Delivery risks.
+- Evaluate delivery performance across cities.
+- Compare classification algorithms.
+- Explore predictive analytics for return-risk identification.
+- Translate analytical findings into business insights.
 
 ---
 
-👥 Project Team
+## 👥 Project Team
 
-Bayt Gadgets – Data Team
+**Bayt Gadgets – Data Team**
 
-- Romisaa Hesham
-- Habiba Gamal
-- Maii Ayman
-- Mahmoud Gamal
-- Mostafa Rebea
-
----
-
-🌟 Project Vision
-
-Bayt Gadgets demonstrates how Data Science and Business Intelligence can work together to solve real-world business challenges.
-
-From raw data to meaningful insights. From insights to smarter decisions.
+| Team Member |
+|:---|
+| Romisaa Hesham |
+| Habiba Gamal |
+| Maii Ayman |
+| Mahmoud Gamal |
+| Mostafa Rebea |
 
 ---
 
-Developed as an E-Commerce Data Analytics & Machine Learning project.
+## 🌟 Project Vision
+
+Bayt Gadgets demonstrates how Data Science, Business Intelligence, and Machine Learning can work together to address real-world e-commerce challenges.
+
+By connecting business analytics with predictive modeling, the project creates a unified environment for understanding performance, exploring risks, and supporting informed decisions.
+
+**From Raw Data to Meaningful Insights.  
+From Insights to Smarter Decisions.**
+
+---
+
+<p align="center">
+  Developed as an E-Commerce Data Analytics & Machine Learning Project.
+</p>
+
+<p align="center">
+  **Bayt Gadgets | Data Team**
+</p>

@@ -205,7 +205,7 @@ Bayt_Gadgets_Web/
 ### 1. Clone the Repository
 
 ```bash
-git clone  https://github.com/username/project-name.git
+git clone  https://github.com/hgameel492-stack/Bayt-Gadgets-AI-Powered-E-Commerce-Analytics-Intelligence-Platform.git
 ```
 
 ### 2. Navigate to the Project

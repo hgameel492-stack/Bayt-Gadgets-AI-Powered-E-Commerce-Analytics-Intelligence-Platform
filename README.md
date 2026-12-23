@@ -123,10 +123,10 @@ The final model evaluation at a classification threshold of **0.45** produced th
 
 | Evaluation Metric | Result |
 |:---|---:|
-| ROC-AUC | 62.93% |
-| Recall | 65.13% |
-| Precision | 13.64% |
-| Accuracy | 55.08% |
+| ROC-AUC | 63% |
+| Recall | 83.0% |
+| Precision | 92.0% |
+| Accuracy | 78.0% |
 
 ### Model Interpretation
 

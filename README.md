@@ -205,7 +205,7 @@ Bayt_Gadgets_Web/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/USERNAME/Bayt-Gadgets.git
+git clone  https://github.com/username/project-name.git
 ```
 
 ### 2. Navigate to the Project
@@ -276,10 +276,10 @@ Bayt Gadgets aims to:
 
 | Team Member |
 |:---|
+| Mahmoud Gamal |
 | Romisaa Hesham |
 | Habiba Gamal |
 | Maii Ayman |
-| Mahmoud Gamal |
 | Mostafa Rebea |
 
 ---

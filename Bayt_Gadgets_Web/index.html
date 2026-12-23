@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bayt Gadgets</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+<link rel="stylesheet" href="viz.css">
+</head>
+<body>
+<canvas id="dust"></canvas>
+<button id="sound" type="button" aria-pressed="true" hidden><span class="eq"><i></i><i></i><i></i></span><b>Sound</b></button>
+
+<div id="gate">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="gate-in">
+    <svg class="logo" viewBox="0 0 52 58"><path d="M26 3 49 16v26L26 55 3 42V16Z"/><path d="M3 16l23 13 23-13M26 29v26"/></svg>
+    <p class="kicker">BAYT GADGETS · DATA TEAM</p>
+    <h2 class="slogan" lang="ar" dir="rtl">خمس عقول.. وحكاية واحدة<span>بنحوّل كل طلب لقرار</span></h2>
+    <ul class="team" aria-label="Team"><li class="p1" style="--c:#ff8fc7;--i:0"><i>RH</i><b>Romisaa Hesham</b></li><li class="p2" style="--c:#f2c14e;--i:1"><i>HG</i><b>Habiba Gamal</b></li><li class="p3" style="--c:#b58cff;--i:2"><i>MA</i><b>Maii Ayman</b></li><li class="p4" style="--c:#5aa9ff;--i:3"><i>MG</i><b>Mahmoud Gamal</b></li><li class="p5" style="--c:#35d0a5;--i:4"><i>MR</i><b>Mostafa Rebea</b></li><li class="mid" aria-hidden="true"><svg class="logo" viewBox="0 0 52 58"><path d="M26 3 49 16v26L26 55 3 42V16Z"/><path d="M3 16l23 13 23-13M26 29v26"/></svg></li></ul>
+    <button id="begin" type="button" class="gold">Let's begin · يلا نبدأ <span>→</span></button>
+  </div>
+</div>
+
+<main id="intro" class="screen">
+  <svg id="ksa" viewBox="-10 -10 450 375" aria-hidden="true"></svg>
+  <img class="flag r" style="--i:13" src="assets/flag.svg" alt="علم المملكة العربية السعودية">
+  <div id="stage" aria-hidden="true">
+    <div class="dev phone" data-d="14"><img src="assets/phone.png" alt=""></div>
+    <div class="dev mixer" data-d="10"><img src="assets/mixer.png" alt=""></div>
+    <div class="dev headphones" data-d="30"><img src="assets/headphones.png" alt=""></div>
+    <div class="dev earbuds" data-d="44"><img src="assets/earbuds.png" alt=""></div>
+    <div class="dev watch" data-d="38"><img src="assets/watch.png" alt=""></div>
+    <div class="dev tag" data-d="52"><img src="assets/tag.png" alt=""></div>
+  </div>
+  <section class="hero">
+    <p class="pill r" style="--i:0">BAYT GADGETS</p>
+    <h2 class="ar r" style="--i:1" lang="ar" dir="rtl">أهلاً وسهلاً</h2>
+    <p class="wel r" style="--i:2">WELCOME TO</p>
+    <h1 aria-label="Bayt Gadgets"></h1>
+    <p class="sub r" style="--i:6">E-commerce Orders &amp; Returns Dashboard</p>
+    <button id="enter" class="gold r" style="--i:7" type="button">Enter Dashboard <span>→</span></button>
+    <ul class="facts r" style="--i:9"><li><b data-n="11728">0</b>orders</li><li><b data-n="14">0</b>cities</li><li><b data-n="5454">0</b>customers</li></ul>
+  </section>
+</main>
+
+<main id="hub" class="screen">
+  <a class="back" href="#intro">← Intro</a>
+  <h2>Choose your dashboard</h2>
+  <p lang="ar" dir="rtl">اختار الأداة اللي عايز تشوف بيها البيانات</p>
+  <div class="tools">
+    <button type="button" class="tool" data-go="powerbi" style="--c:#F2C14E;--i:0">
+      <svg viewBox="0 0 64 64"><rect x="10" y="34" width="11" height="20" rx="3"/><rect x="27" y="22" width="11" height="32" rx="3"/><rect x="44" y="10" width="11" height="44" rx="3"/></svg>
+      <b>Power BI</b><span>Interactive dashboard</span></button>
+    <button type="button" class="tool" data-go="excel" style="--c:#4FBF85;--i:1">
+      <svg viewBox="0 0 64 64" class="line"><rect x="8" y="10" width="48" height="44" rx="5"/><path d="M8 24h48M8 39h48M24 10v44M40 10v44"/></svg>
+      <b>Excel</b><span>Workbook dashboard</span></button>
+    <button type="button" class="tool" data-go="tableau" style="--c:#6FA8DC;--i:2">
+      <svg viewBox="0 0 64 64"><circle cx="14" cy="46" r="6"/><circle cx="26" cy="28" r="9"/><circle cx="44" cy="40" r="5"/><circle cx="48" cy="16" r="8"/></svg>
+      <b>Tableau</b><span>Visual analysis</span></button>
+    <button type="button" class="tool" data-go="ml" style="--c:#b58cff;--i:3">
+      <svg viewBox="0 0 64 64" class="line"><path d="M12 18 32 12 52 18M12 18 32 32 52 18M12 46 32 32 52 46M12 46 32 52 52 46M12 18v28M52 18v28M32 12v40"/><circle cx="32" cy="32" r="6"/><circle cx="12" cy="18" r="4"/><circle cx="52" cy="18" r="4"/><circle cx="12" cy="46" r="4"/><circle cx="52" cy="46" r="4"/></svg>
+      <b>Machine Learning</b><span>Return prediction · 4 models</span></button>
+  </div>
+  <button id="watch" class="gold small" type="button">▶ Watch the story · شاهد الفيديو</button>
+</main>
+
+<main id="app" class="screen">
+  <aside>
+    <div class="brand"><svg class="logo" viewBox="0 0 52 58"><path d="M26 3 49 16v26L26 55 3 42V16Z"/><path d="M3 16l23 13 23-13M26 29v26"/></svg><div><b>BAYT GADGETS</b><span lang="ar" dir="rtl">بيت جادجتس</span></div></div>
+    <nav id="nav"></nav>
+    <a class="side-back" href="#hub">← All tools<span lang="ar" dir="rtl">كل الأدوات</span></a>
+  </aside>
+  <div class="content">
+    <header><div><h2 id="title"></h2><p id="subtitle"></p></div><div id="filters"></div><a id="download" class="gold small" download></a></header>
+    <div id="view"></div>
+  </div>
+</main>
+
+<main id="studio" class="screen">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="st-top">
+    <a class="st-back" href="#hub">← All tools</a>
+    <nav class="st-nav"><a href="#powerbi">Power BI</a><a href="#excel">Excel</a><a href="#tableau">Tableau</a><a href="#ml">ML</a></nav>
+  </header>
+  <div class="st-head">
+    <img class="st-flag" src="assets/flag.svg" alt="علم المملكة العربية السعودية">
+    <div><h2 id="st-title"></h2><p id="st-sub"></p></div>
+    <div class="st-actions"><button type="button" id="auto" class="ghost play-btn">▶ Auto play</button><button type="button" id="reset" class="ghost">↺ Reset</button><a id="st-link" class="ghost" target="_blank" rel="noopener">Open Streamlit ↗</a><a id="st-dl" class="gold small"></a></div>
+  </div>
+  <div id="st-body"></div>
+  <div id="tip" hidden></div>
+</main>
+<dialog id="zoom"><img alt=""></dialog>
+
+<dialog id="player">
+  <button id="close" type="button" aria-label="Close video">✕</button>
+  <video id="story" src="assets/story.mp4" poster="assets/poster.jpg" controls playsinline preload="metadata"></video>
+  <a class="gold small" href="assets/story.mp4" download="Bayt_Gadgets_Story.mp4">⤓ Download video</a>
+</dialog>
+<div id="wipe"></div>
+<audio id="music" loop preload="auto"><source src="assets/song.mp3" type="audio/mpeg"><source src="assets/calm.mp3" type="audio/mpeg"></audio>
+<script src="config.js"></script><script src="data.js"></script><script src="map.js"></script><script src="bi.js"></script><script src="ml.js"></script><script src="viz.js"></script><script src="app.js"></script><script src="extra.js"></script>
+</body>
+</html>

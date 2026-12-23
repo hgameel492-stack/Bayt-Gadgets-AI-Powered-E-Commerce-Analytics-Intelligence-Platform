@@ -1,0 +1,9 @@
+عشان تاخد لينك Streamlit عام:
+1) اعمل Repository جديد على github.com وارفع فيه كل محتويات مجلد streamlit ده.
+2) ادخل share.streamlit.io وسجّل دخول بحساب GitHub.
+3) Create app > اختار الـ Repository > Main file path: app.py > Deploy.
+4) انسخ الرابط وحطه في config.js (في الموقع) مكان  streamlit: ""
+
+للتشغيل على جهازك: دبل كليك على run_streamlit.bat (محتاج Python).
+للتوقع على طلبات جديدة: انسخ model.joblib من Colab (/content/deployment) جنب app.py،
+(الموديل المحفوظ Logistic Regression).

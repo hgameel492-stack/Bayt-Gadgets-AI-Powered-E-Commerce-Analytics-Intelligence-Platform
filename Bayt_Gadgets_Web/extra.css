@@ -1,0 +1,14 @@
+canvas.flag{aspect-ratio:auto;box-shadow:none;border-radius:0;filter:drop-shadow(0 16px 24px rgba(0,0,0,.45))}
+#cap{min-height:3em;direction:rtl;text-align:center;font-size:18px;line-height:1.7;margin:0 0 8px}
+#narr{margin-inline-end:8px;cursor:pointer}
+
+.tools{display:flex;gap:14px;width:min(900px,92vw);height:330px;margin:0 auto 24px;perspective:none}
+.tools .tool{flex:1;min-width:0;align-items:flex-start;justify-content:flex-end;gap:6px;padding:30px;text-align:left;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(0deg,color-mix(in srgb,var(--c) 16%,transparent),rgba(255,255,255,.03) 65%);transition:flex .55s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.tools .tool:hover,.tools .tool:focus-visible{flex:2.2;border-color:var(--c);box-shadow:none}
+.tools .tool svg{width:64px;height:64px;margin:0 0 auto}
+.tools .tool:hover svg{transform:none}
+.tools .tool b,.tools .tool span,.tools .tool em{white-space:nowrap}
+.tools .tool em{font-style:normal;color:var(--c);opacity:0;transition:opacity .3s}
+.tools .tool:hover em,.tools .tool:focus-visible em{opacity:1}
+@media(max-width:700px){.tools{flex-direction:column;height:auto}.tools .tool{flex:none;padding:20px}.tools .tool:hover{flex:none}.tools .tool svg{width:44px;height:44px;margin:0 0 8px}.tools .tool em{opacity:1}}
+#ytbox{position:fixed;left:14px;bottom:14px;width:200px;height:200px;z-index:8;border-radius:12px;overflow:hidden;border:1px solid rgba(201,161,94,.5)}
